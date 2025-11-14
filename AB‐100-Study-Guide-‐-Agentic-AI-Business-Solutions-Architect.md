@@ -1,8 +1,4 @@
-
-# AB-100 Study Guide
-## Agentic AI Business Solutions Architect
-
-### 📚 A Comprehensive Learning Guide for Microsoft Certification
+📚 A Comprehensive Learning Guide for Microsoft Certification
 
 ---
 
